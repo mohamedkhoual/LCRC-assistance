@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Learner-level conformal risk control for assistance decisions (code for 4865-SOIC)"
+authors:
+  - family-names: Khoual
+    given-names: Mohamed
+  - family-names: Elkaimbillah
+    given-names: Zineb
+  - family-names: Ettalbi
+    given-names: Ahmed
+version: "1.0"
+license: MIT
